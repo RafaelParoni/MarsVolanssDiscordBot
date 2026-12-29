@@ -1,0 +1,29 @@
+{
+  "live": "As lives acontecem na Twitch e não têm um horário marcado. Fique de olho no chat <#1520824389736599702> para saber assim que a live for iniciada! 🔔",
+  "discord": "🐈‍⬛ Prrr... Quer trazer mais gente para o meu bando?\n\nO link para convidar seus amigos (ou outros humanos de estimação) para o nosso servidor é este aqui:\n**🔗 https://discord.gg/EefnXtpZc8 **\n\nAviso: se eles não trouxerem petiscos, eu não me responsabilizo! 🐾",
+  "youtube": "🐈‍⬛ Miau! Quer ver os vídeos do meu humano na tela grande?\n\nO canal oficial do YouTube está bem aqui. Corre lá para se inscrever, deixar o gostei e ativar o sininho (o humano diz que isso ajuda a comprar meus sachês!):\n**🔗https://www.youtube.com/@MarsVolans **",
+  "social": "🌐 Nossas Redes Sociais!\n\nFique por dentro de todos os conteúdos, avisos de lives e interações da comunidade seguindo nossos perfis oficiais:\n\n💜 Twitch: https://www.twitch.tv/MarsVolanss\n\n📸 Instagram: https://www.instagram.com/marsvolanss\n\n📺 YouTube: https://www.youtube.com/@MarsVolanss\n\nNão esqueça de ativar as notificações em cada uma delas! 🔔🐈‍⬛",
+  "horario": "🐈‍⬛ Miau! Horário fixo? Aqui quem dita as regras sou eu, e eu durmo muito!\n\nAs lives acontecem na Twitch e não têm um horário marcado (o humano abre a live quando eu deixo).\n\n🔔 Dica do Fumaça: Para não perder nada, fique de olho no chat <#1520824389736599702>! Eu sempre solto um miado por lá avisando assim que a live for iniciada! 🐾",
+  "sobre": "🐈‍⬛ Prrr... Miau! Deixa eu apresentar a minha humana para vocês!\n\nEu sou a Fumaça, a verdadeira chefe desse canal, mas quem senta na cadeira e joga é ela. Leiam aí o que ela tem a dizer:\n\n**\"Me chamo Marina, mas sou mais conhecida por aqui como Mars.\n\nSou meio surda e biruleibe, então às vezes não presto muita atenção e isso fica bem nítido! Tenho um vício enorme em dinossauros e sou fascinada por tubarões. Jogos de sobrevivência me interessam muito, e o meu favorito de longe é o ARK. Além dos games, adoro desenhar desde criança, sei tatuar e faço modelagem 3D.\n\nNota importante: dependendo do jogo, posso parecer meio exaltada... mas juro que é tudo entretenimento! 🦖🦈\"**\n\n🌌 Curiosidade do nome:\n\n→ Mars = Marte 🪐\n\n→ Volans = Peixe Voador 🐟💨\n\nAgora que já conhece ela, vem pro chat! 🐾",
+  "rolesSetups": [
+    {
+      "title": "Cargos do Servidor 3",
+      "description": "teste\n\n\n**teste** \n*teste tete**",
+      "imageUrl": "https://cdn.discordapp.com/attachments/1520497286520766466/1521277066106896454/MARS_VOLANSS_21.png?ex=6a44e7ec&is=6a43966c&hm=a6cbe151542794599e45ff5ef65dd252c3490673393c8a10a707da050594d2ed&",
+      "channelId": "1521565678098714736",
+      "messageId": "1521577770445181109",
+      "roles": [
+        {
+          "name": "Fiqure por dentro das lives",
+          "roleId": "1521574970726023168",
+          "emoji": "💚"
+        }
+      ]
+    }
+  ],
+  "customCommands": [],
+  "live_alert_msg": "<@&1521603080674607319>  MarsVolanss em live agora!  <:VaiTomando:1530251621345267853>",
+  "live_alert_title": "{title}",
+  "live_alert_desc": "",
+  "live_alert_image": ""
+}
