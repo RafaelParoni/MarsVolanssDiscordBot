@@ -1,7 +1,8 @@
-const { ActivityType, PermissionFlagsBits, MessageFlags } = require('discord.js');
+const { PermissionFlagsBits, MessageFlags } = require('discord.js');
 const { TWITCH_STREAMER_NAME } = require('../config/env');
 const { setStreamLive } = require('../storage/stateStore');
 const { fetchCurrentStreamData, sendDiscordAlert, scheduleNextCheck } = require('../services/twitchService');
+const { setLivePresence } = require('../services/presenceService');
 
 async function handleLiveOnCommand(interaction, client) {
   if (!interaction.memberPermissions?.has(PermissionFlagsBits.Administrator)) {
@@ -36,9 +37,7 @@ async function handleLiveOnCommand(interaction, client) {
 
   setStreamLive(true);
   scheduleNextCheck(client);
-  client.user.setActivity(TWITCH_STREAMER_NAME.toLowerCase().trim(), {
-    type: ActivityType.Watching
-  });
+  setLivePresence(client);
 
   return interaction.editReply({
     content: '✅ Mensagem de live enviada e status da live alterado para **online (`isLive: true`)**! A próxima checagem será em 5 minutos.'

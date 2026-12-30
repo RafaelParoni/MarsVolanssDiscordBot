@@ -1,4 +1,3 @@
-const { ActivityType } = require('discord.js');
 const {
   DISCORD_CHANNEL_ID,
   TWITCH_CLIENT_ID,
@@ -7,6 +6,7 @@ const {
 } = require('../config/env');
 const { loadConfig } = require('../storage/configStore');
 const { getStreamState, setStreamLive } = require('../storage/stateStore');
+const { setLivePresence, setRandomCatPresence } = require('./presenceService');
 
 const TIMEZONE = 'America/Sao_Paulo';
 const ONE_MIN_MS = 60 * 1000;
@@ -184,14 +184,15 @@ async function checkStreamStatus(client) {
     if (!streamState.isLive) {
       console.log(`[Twitch] ${streamer} acabou de entrar AO VIVO! Enviando alerta...`);
       setStreamLive(true);
+      setLivePresence(client);
       await sendDiscordAlert(client, streamData);
     } else {
-      client.user.setActivity(streamer, { type: ActivityType.Watching });
+      setLivePresence(client);
     }
   } else if (streamState.isLive) {
     console.log(`[Twitch] ${streamer} está offline.`);
     setStreamLive(false);
-    client.user.setPresence({ activities: [], status: 'online' });
+    setRandomCatPresence(client);
   }
 }
 

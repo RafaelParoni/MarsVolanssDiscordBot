@@ -18,6 +18,10 @@ Bot de Discord em **Node.js** (`discord.js` v14) focado em alertas automáticos 
     - `16:30` às `22:00` → a cada **1 minuto**
     - Demais horários → a cada **3 minutos**
 
+### Status Dinâmico do Bot
+- **Em live**: exibe `Assistindo Marsvolanss`.
+- **Offline**: alterna automaticamente a cada 15 minutos entre atividades aleatórias de gato (ex.: *Jogando coisas da mesa no chão*, *Assistindo os passarinhos pela janela*, *Ouvindo o sachê sendo aberto*).
+
 ### Reação Automática em Boas-vindas
 - A cada nova mensagem no canal definido em `WELCOME_CHANNEL_ID` (ignorando bots), reage automaticamente com um emoji aleatório da lista:
   `💛 🐈‍⬛ 😺 😻 😸 😹 🐟 🐠 🐡 💜`
@@ -54,7 +58,8 @@ MarsVolanssDiscordBot/
     │   ├── configStore.js           # Persistência do config.json
     │   └── stateStore.js            # Persistência do state.json (isLive)
     ├── services/
-    │   └── twitchService.js         # OAuth Twitch, monitoramento dinâmico e alerta no Discord
+    │   ├── twitchService.js         # OAuth Twitch, monitoramento dinâmico e alerta no Discord
+    │   └── presenceService.js       # Status dinâmico (Assistindo Marsvolanss / atividades de gato)
     ├── commands/
     │   ├── definitions.js           # Definição e registro dos Slash Commands
     │   ├── freeCommands.js          # Comandos livres (/live, /discord, etc.)
